@@ -1,0 +1,9 @@
+dash
+dash-leaflet
+dash-extensions
+plotly
+pandas
+numpy
+scipy
+pyarrow
+gunicorn
